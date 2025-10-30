@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"ValidadorDeEmailTest::testEmailValido":0,"ValidadorDeEmailTest::testEmailInvalido":0,"ValidadorDeEmailMockTest::testDeveEnviarEmailDeConfirmacaoQuandoEmailForValido":0.002,"ValidadorDeEmailMockTest::testNaoDeveEnviarEmailQuandoEmailForInvalido":0}}
